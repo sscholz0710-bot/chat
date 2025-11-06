@@ -1,0 +1,63 @@
+from fpdf import FPDF
+
+pdf = FPDF()
+pdf.add_page()
+pdf.set_auto_page_break(auto=True, margin=15)
+
+pdf.set_font("Helvetica", 'B', 16)
+pdf.cell(0, 10, "Interview Summary: Librarian – St. Andrew’s Episcopal School, Austin, TX", ln=True)
+pdf.ln(6)
+pdf.set_font("Helvetica", '', 12)
+
+pdf.multi_cell(0, 8, "🎯 Core Alignment\n"
+"Mission fit:\n"
+"• Develops scholars, artists, athletes, and servants who are curious, courageous, and compassionate global citizens.\n"
+"• Embodies Episcopal values of community, inclusivity, and whole-person formation (mind, body, spirit).\n\n"
+"My connection:\n"
+"As a librarian and educator, I see the library as the heart of that mission — a place where curiosity is cultivated, diversity is celebrated, and learning connects intellect with empathy and service.\n")
+
+pdf.ln(3)
+pdf.multi_cell(0, 8, "📚 Key Strengths\n"
+"• Instructional Partner: Collaborates with faculty to integrate information literacy, research, and media fluency into all disciplines.\n"
+"• Innovative Leader: Supports STEM and design thinking through inquiry projects, makerspace collaboration, and ethical research guidance.\n"
+"• Inclusive Curator: Builds collections that reflect diverse voices and viewpoints, fostering empathy and belonging.\n"
+"• Community Builder: Creates a warm, joyful library culture that celebrates reading, creativity, and service.\n"
+"• Tech-Savvy Educator: Experienced with digital platforms, databases, citation tools, and emerging media to empower student researchers.\n")
+
+pdf.ln(3)
+pdf.multi_cell(0, 8, "🌍 Strategic Awareness\n"
+"• “Raise the Roof” Campaign: Building a new Athletics Complex & Student Union → community gathering & student wellbeing.\n"
+"• Future STEM Center & Middle School Campus: Focus on innovation, collaboration, and inquiry-based learning.\n"
+"• Commitment to DEI: Library as a visible expression of inclusivity through programs, displays, and diverse resources.\n"
+"• Episcopal Identity: Respectful of all faiths; encourages moral reflection, community service, and integrity in scholarship.\n")
+
+pdf.ln(3)
+pdf.multi_cell(0, 8, "💬 Talking Points / Quick Phrases\n"
+"• Whole-person education through stories and inquiry.\n"
+"• Curiosity, courage, and compassion guide my library philosophy.\n"
+"• The library as a bridge — connecting scholarship with creativity and service.\n"
+"• Every student should see themselves reflected on our shelves.\n"
+"• Libraries as laboratories for ideas — where research, reflection, and imagination meet.\n")
+
+pdf.ln(3)
+pdf.multi_cell(0, 8, "💡 Signature Ideas to Share\n"
+"• Global Citizens Reading Challenge – connecting literature to service learning and world cultures.\n"
+"• STEM Story Hour – blending narrative and innovation to support the new STEM Center.\n"
+"• Student Library Advisory Council – empowering students to co-create programs and book selections.\n")
+
+pdf.ln(3)
+pdf.multi_cell(0, 8, "❓ Smart Questions to Ask\n"
+"1. How does the library currently collaborate with chapel and community service initiatives?\n"
+"2. In what ways will the new STEM Center influence information literacy or library programming?\n"
+"3. What are the school’s current priorities for professional growth and collaboration among faculty?\n"
+"4. How does St. Andrew’s define success for the library program in the next 3–5 years?\n")
+
+pdf.ln(3)
+pdf.set_font("Helvetica", 'I', 12)
+pdf.multi_cell(0, 8, "✨ Closing Line\n"
+"“I’m inspired by how St. Andrew’s integrates faith, intellect, and community. "
+"I’d love to help make the library a place where that spirit comes alive — "
+"where curiosity leads to compassion, and learning becomes service.”")
+
+pdf.output("St_Andrews_Librarian_Interview_Summary.pdf")
+print("PDF created: St_Andrews_Librarian_Interview_Summary.pdf")
